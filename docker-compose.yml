@@ -1,0 +1,8 @@
+name: eureka-server-app
+
+services:
+
+  java-spring-app:
+    build: .
+    ports:
+      - "8761:8761"
